@@ -250,8 +250,6 @@ This project teaches:
 - [Base Documentation](https://docs.base.org)
 - [Solidity Documentation](https://docs.soliditylang.org)
 - [ethers.js Documentation](https://docs.ethers.org)
-- [React Documentation](https://react.dev)
-- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
 - [MetaMask Documentation](https://docs.metamask.io)
 
 ## 📄 License
